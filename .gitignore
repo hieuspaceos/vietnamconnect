@@ -1,0 +1,58 @@
+# Database
+/database/
+
+# Images directory
+/image/
+
+# Custom app directories
+/vnct/
+
+# Download temp files
+*.crdownload
+
+# Images / Uploads
+/public/uploads/*
+/public/images/*
+/public/photos/*
+!/public/uploads/.gitkeep
+!/public/images/.gitkeep
+!/public/photos/.gitkeep
+
+# Error logs
+/public/error_log
+/storage/logs/*
+!/storage/logs/.gitkeep
+
+# Environment
+.env
+.env.backup
+.env.production
+
+# Node_modules
+/node_modules
+/vendor
+
+# Laravel
+/storage/*.key
+/bootstrap/cache/*
+/public/hot
+/public/storage
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log
+yarn-error.log
+
+# Cache
+/.cache
+/bootstrap/cache/
