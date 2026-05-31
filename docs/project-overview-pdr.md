@@ -23,6 +23,7 @@ VietnamConnect is a Vietnamese E-commerce and Content Management System built on
 | Email | PHPMailer 6.5 |
 | Data Tables | mediconesystems/livewire-datatables ^0.6.8 |
 | Database | MySQL (via Eloquent ORM) |
+| Database Dump | `database/vietnamconnect.sql` (gitignored - not pushed to GitHub) |
 
 ---
 

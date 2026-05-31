@@ -137,7 +137,12 @@ views/
 
 ---
 
-## Database Notes
+## Database
+
+**SQL Dump:** `database/vietnamconnect.sql` (1.8MB)
+- Contains full schema and data for the project
+- Located in `database/` directory (gitignored - not pushed to GitHub)
+- 27 Eloquent models matching database tables
 
 - All content models use `where_language` global scope
 - Products use polymorphic color/size pivot

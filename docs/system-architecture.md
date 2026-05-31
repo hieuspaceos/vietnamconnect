@@ -156,6 +156,8 @@ GET → /language/vi
 
 ## Database Schema
 
+**SQL Dump:** `database/vietnamconnect.sql` (gitignored - not pushed to GitHub)
+
 ### Core Tables
 
 **users** - Jetstream/Sanctum auth
